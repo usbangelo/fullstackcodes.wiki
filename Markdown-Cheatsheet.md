@@ -4,18 +4,18 @@ You can also check out [more Markdown tools](https://github.com/adam-p/markdown-
 
 Table of Contents:
 
-Headers
-Emphasis
-Lists
-Links
-Images
-Code and Syntax Highlighting
-Tables
-Blockquotes
-Inline HTML
-Horizontal Rule
-Line Breaks
-YouTube Videos
+[Headers](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#headers)
+[Emphasis](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#emphasis)
+[Lists](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#lists)
+[Links](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#links)
+[Images](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#images)
+[Code and Syntax Highlighting](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#code-and-syntax-highlighting)
+[Tables](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#tables)
+[Blockquotes](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#blockquotes)
+[Inline HTML](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#inline-html)
+[Horizontal Rule](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#horizontal-rule)
+[Line Breaks](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#line-breaks)
+[YouTube Videos](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#youtube-videos)
 
 ## Headers
 
@@ -182,7 +182,7 @@ Reference-style:
 
 ## Code and Syntax Highlighting
 
-Code blocks are part of the Markdown spec, but syntax highlighting isn't. However, many renderers -- like Github's and Markdown Here -- support syntax highlighting. Which languages are supported and how those language names should be written will vary from renderer to renderer. Markdown Here supports highlighting for dozens of languages (and not-really-languages, like diffs and HTTP headers); to see the complete list, and how to write the language names, see the highlight.js demo page.
+Code blocks are part of the Markdown spec, but syntax highlighting isn't. However, many renderers -- like Github's and Markdown Here -- support syntax highlighting. Which languages are supported and how those language names should be written will vary from renderer to renderer. Markdown Here supports highlighting for dozens of languages (and not-really-languages, like diffs and HTTP headers); to see the complete list, and how to write the language names, see the [highlight.js demo page](http://softwaremaniacs.org/media/soft/highlight/test.html).
 
 ```
 Inline `code` has `back-ticks around` it.
@@ -365,4 +365,3 @@ Or, in pure Markdown, but losing the image sizing and border:
 ```
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
 ```
-Referencing a bug by #bugID in your git commit links it to the slip. For example #1.
