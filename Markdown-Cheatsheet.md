@@ -5,16 +5,27 @@ You can also check out [more Markdown tools](https://github.com/adam-p/markdown-
 Table of Contents:
 
 [Headers](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#headers)
+
 [Emphasis](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#emphasis)
+
 [Lists](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#lists)
+
 [Links](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#links)
+
 [Images](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#images)
+
 [Code and Syntax Highlighting](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#code-and-syntax-highlighting)
+
 [Tables](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#tables)
+
 [Blockquotes](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#blockquotes)
+
 [Inline HTML](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#inline-html)
+
 [Horizontal Rule](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#horizontal-rule)
+
 [Line Breaks](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#line-breaks)
+
 [YouTube Videos](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#youtube-videos)
 
 ## Headers
