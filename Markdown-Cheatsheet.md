@@ -56,14 +56,14 @@ Alternatively, for H1 and H2, an underline-ish style:
 ## Emphasis
 
 ```
-Emphasis, aka italics, with _asterisks_ or _underscores_.
-Strong emphasis, aka bold, with **asterisks** or **underscores**.
+Emphasis, aka italics, with *asterisks* or _underscores_.
+Strong emphasis, aka bold, with **asterisks** or __underscores__.
 Combined emphasis with **asterisks and _underscores_**.
 Strikethrough uses two tildes. ~~Scratch this.~~
 ```
 
-Emphasis, aka italics, with _asterisks_ or _underscores_.<br/>
-Strong emphasis, aka bold, with **asterisks** or **underscores**.<br/>
+Emphasis, aka italics, with *asterisks* or _underscores_.<br/>
+Strong emphasis, aka bold, with **asterisks** or __underscores__.<br/>
 Combined emphasis with **asterisks and _underscores_**.<br/>
 Strikethrough uses two tildes. ~~Scratch this.~~<br/>
 
