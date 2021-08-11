@@ -3,7 +3,6 @@ This is intended as a quick reference and showcase. For more complete info, see 
 You can also check out [more Markdown tools](https://github.com/adam-p/markdown-here/wiki/Other-Markdown-Tools).
 
 Table of Contents:
-
 [Headers](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#headers)<br />
 [Emphasis](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#emphasis)<br />
 [Lists](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#lists)<br />
