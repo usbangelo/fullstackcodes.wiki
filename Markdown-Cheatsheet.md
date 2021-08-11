@@ -4,11 +4,9 @@ You can also check out [more Markdown tools](https://github.com/adam-p/markdown-
 
 Table of Contents:
 
-[Headers](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#headers)
-
-[Emphasis](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#emphasis)
-
-[Lists](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#lists)
+[Headers](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#headers)<br />
+[Emphasis](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#emphasis)<br />
+[Lists](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#lists)<br />
 
 [Links](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#links)
 
