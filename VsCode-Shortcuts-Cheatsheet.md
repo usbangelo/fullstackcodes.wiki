@@ -1,7 +1,16 @@
 Todos os atalhos uteis do teclado dentro do vsCode
 
 Tabela de Conteúdos:<br />
-
+[Geral](https://github.com/usbangelo/fullstackcodes/wiki/VsCode-Shortcuts-Cheatsheet#geral)<br />
+[Edição básica](https://github.com/usbangelo/fullstackcodes/wiki/VsCode-Shortcuts-Cheatsheet#edição-básica)<br />
+[Navegação](https://github.com/usbangelo/fullstackcodes/wiki/VsCode-Shortcuts-Cheatsheet#navegação)
+[Pesquise e substitua](https://github.com/usbangelo/fullstackcodes/wiki/VsCode-Shortcuts-Cheatsheet#pesquise-e-substitua)<br />
+[Multi-cursor e seleção](https://github.com/usbangelo/fullstackcodes/wiki/VsCode-Shortcuts-Cheatsheet#multi-cursor-e-seleção)<br />
+[Gerenciamento de editor](https://github.com/usbangelo/fullstackcodes/wiki/VsCode-Shortcuts-Cheatsheet#gerenciamento-de-editor)<br />
+[Gerenciamento de arquivos](https://github.com/usbangelo/fullstackcodes/wiki/VsCode-Shortcuts-Cheatsheet#gerenciamento-de-arquivos)<br />
+[Exibição](https://github.com/usbangelo/fullstackcodes/wiki/VsCode-Shortcuts-Cheatsheet#exibição)<br />
+[Depurar](https://github.com/usbangelo/fullstackcodes/wiki/VsCode-Shortcuts-Cheatsheet#depurar)<br />
+[Terminal integrado](https://github.com/usbangelo/fullstackcodes/wiki/VsCode-Shortcuts-Cheatsheet#terminal-integrado)<br />
 
 ### Geral
 * Ctrl + Shift + P paleta de comando F1 Show
