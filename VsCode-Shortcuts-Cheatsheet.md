@@ -142,4 +142,4 @@
 * Shift + PgUp / PgDn Rola a página para cima / baixo
 * Ctrl + Home / End Rola para cima / baixo
 
-> Compilado de todos os atalhos feito por Angelo S Dorfey
+> Compilado de todos os atalhos vscode feito por Angelo S Dorfey
