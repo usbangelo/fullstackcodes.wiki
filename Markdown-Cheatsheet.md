@@ -62,10 +62,10 @@ Combined emphasis with **asterisks and _underscores_**.
 Strikethrough uses two tildes. ~~Scratch this.~~
 ```
 
-Emphasis, aka italics, with _asterisks_ or _underscores_.
-Strong emphasis, aka bold, with **asterisks** or **underscores**.
-Combined emphasis with **asterisks and _underscores_**.
-Strikethrough uses two tildes. ~~Scratch this.~~
+Emphasis, aka italics, with _asterisks_ or _underscores_.<br/>
+Strong emphasis, aka bold, with **asterisks** or **underscores**.<br/>
+Combined emphasis with **asterisks and _underscores_**.<br/>
+Strikethrough uses two tildes. ~~Scratch this.~~<br/>
 
 ## Lists
 
