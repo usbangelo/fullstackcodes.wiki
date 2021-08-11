@@ -1,7 +1,9 @@
-# Todos os atalhos do teclado
+Todos os atalhos uteis do teclado dentro do vsCode
+
+Tabela de Conteúdos:<br />
 
 
-## Geral
+### Geral
 * Ctrl + Shift + P paleta de comando F1 Show
 * Ctrl + P Quick Open, vá para o arquivo ...
 * Ctrl + Shift + N Nova janela / instância
@@ -9,7 +11,7 @@
 * Ctrl +, configurações do usuário
 * Ctrl + K Ctrl + S Atalhos de teclado
 
-## Edição básica
+### Edição básica
 * Ctrl + X Linha de corte (seleção vazia)
 * Ctrl + C Copiar linha (seleção vazia)
 * Alt + ↑ / ↓ Mover linha para cima / baixo
@@ -36,7 +38,7 @@
 * Shift + Alt + A Alternar comentário do bloco
 * Alt + Z Toggle quebra automática de palavras
 
-## Navegação
+### Navegação
 * Ctrl + T Mostrar todos os símbolos
 * Ctrl + G Ir para linha ...
 * Ctrl + P Ir para arquivo ...
@@ -48,7 +50,7 @@
 * Alt + ← / → Retroceder / avançar
 * Ctrl + M Toggle Tab move o foco
 
-## Pesquise e substitua
+### Pesquise e substitua
 * Ctrl + F Encontrar
 * Ctrl + H Substituir
 * F3 / Shift + F3 Encontrar próximo / anterior
@@ -57,7 +59,7 @@
 * Ctrl + K Ctrl + D Move a última seleção para a próxima Find match
 * Alt + C / R / W Alternar maiúsculas / minúsculas / regex / palavra inteira
 
-## Multi-cursor e seleção
+### Multi-cursor e seleção
 * Alt + Clique no cursor Inserir
 * Ctrl + Alt + ↑ / ↓ Inserir cursor acima / abaixo
 * Ctrl + U Desfazer a última operação do cursor
@@ -83,7 +85,7 @@
 * Ctrl + K Ctrl + X Cortar espaços em branco à direita
 * Ctrl + K M Alterar idioma do arquivo
 
-## Gerenciamento de editor
+### Gerenciamento de editor
 * Ctrl + F4, Ctrl + W Fechar editor
 * Ctrl + K F Fechar pasta
 * Ctrl + \ Split editor
@@ -92,7 +94,7 @@
 * Ctrl + Shift + PgUp / PgDn Mover editor para a esquerda / direita
 * Ctrl + K ← / → Mover o grupo do editor ativo
 
-## Gerenciamento de arquivos
+### Gerenciamento de arquivos
 * Ctrl + N Novo Arquivo
 * Ctrl + O Abrir arquivo ...
 * Ctrl + S Salvar
@@ -108,7 +110,7 @@
 * Ctrl + K R Revela o arquivo ativo no Explorer
 * Ctrl + K O Mostra o arquivo ativo em uma nova janela / instância
 
-## Exibição
+### Exibição
 * F11 Alternar tela cheia
 * Shift + Alt + 0 Alternar o layout do editor (horizontal / vertical)
 * Ctrl + = / - Zoom in / out
@@ -125,7 +127,7 @@
 * Ctrl + K V Abre a pré-visualização do Markdown para o lado
 * Ctrl + KZ Modo Zen (Esc Esc para sair)
 
-## Depurar
+### Depurar
 * F9 Alternar ponto de interrupção
 * F5 Iniciar / Continuar
 * Shift + F5 Stop
@@ -133,7 +135,7 @@
 * F10 Passar por cima
 * Ctrl + K Ctrl + I Mostrar o cursor
 
-## Terminal integrado
+### Terminal integrado
 * Ctrl + `Mostrar terminal integrado
 * Ctrl + Shift + `Criar novo terminal
 * Ctrl + C Copiar seleção
