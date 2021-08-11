@@ -7,24 +7,15 @@ Table of Contents:
 [Headers](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#headers)<br />
 [Emphasis](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#emphasis)<br />
 [Lists](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#lists)<br />
-
-[Links](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#links)
-
-[Images](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#images)
-
-[Code and Syntax Highlighting](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#code-and-syntax-highlighting)
-
-[Tables](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#tables)
-
-[Blockquotes](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#blockquotes)
-
-[Inline HTML](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#inline-html)
-
-[Horizontal Rule](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#horizontal-rule)
-
-[Line Breaks](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#line-breaks)
-
-[YouTube Videos](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#youtube-videos)
+[Links](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#links)<br />
+[Images](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#images)<br />
+[Code and Syntax Highlighting](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#code-and-syntax-highlighting)<br />
+[Tables](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#tables)<br />
+[Blockquotes](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#blockquotes)<br />
+[Inline HTML](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#inline-html)<br />
+[Horizontal Rule](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#horizontal-rule)<br />
+[Line Breaks](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#line-breaks)<br />
+[YouTube Videos](https://github.com/usbangelo/fullstackcodes/wiki/Markdown-Cheatsheet#youtube-videos)<br />
 
 ## Headers
 
